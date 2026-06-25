@@ -1,0 +1,6 @@
+{
+  "name": "Last Minute Life Saver",
+  "description": "An AI-powered productivity and deadline rescue dashboard that keeps you on track when time is running out, with highly interactive 3D Spline backgrounds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
